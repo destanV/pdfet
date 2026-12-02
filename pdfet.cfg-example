@@ -1,0 +1,12 @@
+[pdfet]
+
+# google yahut http
+type = http 
+source = en
+target = tr
+
+# HTTP ile LLM kullanıyorsan doldur
+url = 
+model =
+api_key_env =
+timeout =

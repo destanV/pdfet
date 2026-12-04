@@ -2,7 +2,7 @@
 
 ## Önsöz
 
-Neden uzun kitaplar olunca direkt AI'a "bunu çevir" diyemiyoruz: GPT-6.2 sol low effort ile, skill vb. yüklemeden "Atomic Habits" pdf'sini çevirmek, 5 saatlik limit sayfa başına %1'den biraz fazlasını tüketti. Kitabın yarısında limit doldu bile. Ama tokenlerin çoğunluğunu yakan iş çeviri işi değildi. Formatlama, dosyaya tekrar yazma vesaire LLM şart olmayan işlerdi. Bu repo'da LLM'e sadece çeviri işi yaptırıyoruz, sayfaları okuma, geri yazma gibi pdf işleri LLM'e gitmiyor. Scriptle yapılıyor. 
+Neden uzun kitaplar olunca direkt AI'a "bunu çevir" diyemiyoruz: GPT-6.2 sol low effort ile "Atomic Habits" pdf'sini çevirmek, 5 saatlik limit sayfa başına %1'den biraz fazlasını tüketti. Kitabın yarısında limit doldu bile. Ama tokenlerin çoğunluğunu yakan iş çeviri işi değildi. Formatlama, dosyaya tekrar yazma vesaire LLM şart olmayan işlerdi. Bu repo'da LLM'e sadece çeviri işi yaptırıyoruz, sayfaları okuma, geri yazma gibi pdf işleri LLM'e gitmiyor. Scriptle yapılıyor. 
 Aynı codex aboneliği ile (API'ymişçesine kullanabilmek için CLIProxyAPI kullanarak) pdfet kullanınca sonuç: __pdfet limitin %32 sini kullandı. 10 kata yakın token tasarrufu.__
 
 ## Nedir

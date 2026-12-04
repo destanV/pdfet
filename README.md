@@ -16,7 +16,7 @@ Gereksinimler:
 
 - Python >=3.11
 - Linux/macOS
-- Tesseract
+- Tesseract (paket adı apt için `tesseract-ocr`, brew, pacman, dnf için `tesseract`)
 
 
 1. Repoyu uygun bir yere clone atıp cwdye alın
